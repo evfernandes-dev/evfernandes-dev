@@ -25,8 +25,7 @@ I currently work at a public pharmacy in Recife, where I developed a Python tool
 - Software architecture and clean code
 - Automated testing
 - AI agents, RAG and local LLM integrations
-- AI courses from Databricks and IBM
-
+  
 ## Professional Goals
 
 Looking for a back-end internship, on-site in Recife or remote.
