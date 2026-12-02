@@ -1,16 +1,10 @@
 # Emanuel Vitor Fernandes Nascimento
 
-**AI Engineer Intern | Python · LLMs · RAG · Java · Spring Boot**
+**Seeking AI Engineer Internship | Python · LLMs · RAG · Java · Spring Boot**
 
-Systems Analysis and Development student ( 2026–2029). I build AI applications on solid back-end foundations: I integrate LLMs into real products, evaluate them systematically, and build the REST APIs around them.
+Systems Analysis and Development student (Estácio, 2026–2029). I build AI applications on solid back-end foundations: I integrate LLMs into real products, evaluate them systematically, and build the REST APIs around them.
 
-## What I build
-
-- **hanoi-eval:** lab that tests local LLMs on the Tower of Hanoi (baseline, error memory, RAG)
-- **assistente-financeiro:** AI personal finance assistant on Telegram (Groq, PostgreSQL)
-- **digital-banking-api:** REST API with Java and Spring Boot, with validation, error handling and tests
-- **helpdesk-pro:** ticket management REST API with Java 21 and MySQL
-- **calculadora-valproato:** Python desktop tool I built for my job at a public pharmacy to plan medication dispensing
+At a public pharmacy in Recife, I built a Python tool to plan medication dispensing, which taught me to build software around real operational needs.
 
 ## Stack
 
@@ -22,8 +16,8 @@ Systems Analysis and Development student ( 2026–2029). I build AI applications
 ## Now learning
 AI agents · RAG pipelines · software architecture · automated testing
 
-## Looking for
-AI engineering or back-end internship, in Recife or remote.
+## Open to
+AI engineering or back-end internships, in Recife or remote.
 Portuguese (native) · English (B1)
 
 📧 emanuelvitorfn7@gmail.com · 📍 Recife, Brazil
