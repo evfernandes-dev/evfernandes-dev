@@ -36,5 +36,4 @@ Looking for a back-end internship, on-site in Recife or remote.
 
 - **LinkedIn:** [Emanuel Vitor Fernandes](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/)
 - **Email:** emanuelvitorfn7@gmail.com
-- **GitHub:** [evfernandes-dev](https://github.com/evfernandes-dev)
 - **Location:** Recife, Pernambuco, Brazil
