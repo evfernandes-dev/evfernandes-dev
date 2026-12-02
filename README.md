@@ -1,39 +1,29 @@
 # Emanuel Vitor Fernandes Nascimento
 
-**Back-End Developer in Training | Java · Spring Boot · REST APIs · Python · AI**
+**AI Engineer Intern | Python · LLMs · RAG · Java · Spring Boot**
 
-Systems Analysis and Development student at Estácio, focused on back-end development with Java and Spring Boot.
+Systems Analysis and Development student (Estácio, 2026–2029). I build AI applications on solid back-end foundations: I integrate LLMs into real products, evaluate them systematically, and build the REST APIs around them.
 
-I build REST APIs and backend applications, working with business logic, database integration, validations, and automated tests. I also use Python for automation and AI projects, such as personal assistants and tools that evaluate local LLMs.
+## What I build
 
-I currently work at a public pharmacy in Recife, where I developed a Python tool to support medication dispensing control. This experience taught me to build software around real operational problems and practical needs.
+- **hanoi-eval:** lab that tests local LLMs on the Tower of Hanoi (baseline, error memory, RAG)
+- **assistente-financeiro:** AI personal finance assistant on Telegram (Groq, PostgreSQL)
+- **digital-banking-api:** REST API with Java and Spring Boot, with validation, error handling and tests
+- **helpdesk-pro:** ticket management REST API with Java 21 and MySQL
+- **calculadora-valproato:** Python desktop tool I built for my job at a public pharmacy to plan medication dispensing
 
-## Technical Skills
+## Stack
 
-**Back-end:** Java · Spring Boot · Spring Data JPA · REST APIs · Python · FastAPI
+- **AI & LLMs:** Python · Ollama · Groq API · RAG · LLM integrations
+- **Back-end:** Java · Spring Boot · Spring Data JPA · FastAPI · REST APIs
+- **Data:** MySQL · PostgreSQL · SQLite
+- **Tools:** Git · Docker · n8n · JUnit 5 · Mockito
 
-**Databases:** MySQL · PostgreSQL · SQLite · SQL
+## Now learning
+AI agents · RAG pipelines · software architecture · automated testing
 
-**Testing:** JUnit 5 · Mockito
+## Looking for
+AI engineering or back-end internship, in Recife or remote.
+Portuguese (native) · English (B1)
 
-**AI & LLMs:** Ollama (local LLMs) · Groq API · LLM integrations · basic RAG
-
-**Tools & Automation:** Git · GitHub · Docker · n8n
-
-## Currently Learning
-
-- Software architecture and clean code
-- Automated testing
-- AI agents, RAG and local LLM integrations
-  
-## Professional Goals
-
-Looking for a back-end internship, on-site in Recife or remote.
-
-**English:** B1 (Intermediate)
-
-## Contact
-
-- **LinkedIn:** [Emanuel Vitor Fernandes](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/)
-- **Email:** emanuelvitorfn7@gmail.com
-- **Location:** Recife, Pernambuco, Brazil
+📧 emanuelvitorfn7@gmail.com · 📍 Recife, Brazil
