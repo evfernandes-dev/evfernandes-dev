@@ -1,8 +1,8 @@
 # Emanuel Vitor Fernandes Nascimento
 
-**Seeking AI Engineer Internship | Python · LLMs · RAG · Java · Spring Boot**
+Seeking AI Engineer & Back-End Internship | Python · LLMs · RAG · Java · Spring Boot
 
-Systems Analysis and Development student (2026–2029). I build AI applications on solid back-end foundations: I integrate LLMs into real products, evaluate them systematically, and build the REST APIs around them.
+Systems Analysis and Development student (2026–2029). I build LLM applications and REST APIs on solid back-end foundations, and I measure whether they actually work: in my local LLM experiments on 3-disk Tower of Hanoi, a block-based strategy solved 4/5 runs, while baseline and RAG scored 0/5.
 
 At a public pharmacy in Recife, I built a Python tool to plan medication dispensing, which taught me to build software around real operational needs.
 
