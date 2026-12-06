@@ -1,6 +1,6 @@
 # Emanuel Vitor | Desenvolvedor de Software
 
-**Back-end e IA aplicada · Python · Java · Spring Boot · FastAPI · LLMs · RAG**
+**Back-end e IA aplicada · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
 
 Em busca de estágio em desenvolvimento back-end ou engenharia de IA, em Recife ou remoto.
 
@@ -12,9 +12,9 @@ Em busca de estágio em desenvolvimento back-end ou engenharia de IA, em Recife 
 
 Construo APIs REST e aplicações com LLMs, e meço se elas realmente funcionam.
 
-No [hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval), testei o qwen2.5:3b (via Ollama) na Torre de Hanói. Com estado e movimentos legais informados a cada passo, o modelo resolveu 3 discos em 10 de 10 execuções (temperatura 0). Com RAG sobre um corpus de regras, errou as 30. Cada movimento é validado em código, e o modelo nunca avalia a si mesmo.
+No [hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval), um teste exploratório com o qwen2.5:3b (via Ollama), o modelo resolveu a Torre de Hanói de 3 discos em 10 de 10 execuções (temperatura 0) quando recebia o estado e os movimentos legais a cada passo. Com RAG sobre um corpus de regras, errou as 30. Cada movimento é validado em código, e o modelo nunca avalia a si mesmo.
 
-O [estoque-ia](https://github.com/evfernandes-dev/estoque-ia) é um agente com tool calling que consulta o estoque de uma farmácia (dados fictícios). Medi o LLM sozinho (6 de 12) e com roteamento determinístico (12 de 12), para separar o que vem do modelo do que vem da engenharia.
+O [estoque-ia](https://github.com/evfernandes-dev/estoque-ia) é um agente com tool calling que consulta o estoque de uma farmácia (dados fictícios). Em um conjunto fixo de 12 perguntas, medi o LLM sozinho (6 de 12) e com roteamento determinístico (12 de 12), para separar o que vem do modelo do que vem da engenharia.
 
 Em uma farmácia pública no Recife, desenvolvi uma ferramenta em Python para planejar a dispensação de medicamentos. Foi ali que aprendi a fazer software a partir de uma necessidade operacional real.
 
@@ -22,10 +22,10 @@ Em uma farmácia pública no Recife, desenvolvi uma ferramenta em Python para pl
 
 ## Stack
 
-- **Back-end:** Java, Spring Boot, Spring Data JPA, FastAPI, APIs REST
-- **IA e LLMs:** Python, Ollama (modelos locais), RAG, tool calling
+- **Back-end:** Python, FastAPI, Java, Spring Boot, Spring Data JPA, APIs REST
+- **IA e LLMs:** Ollama (modelos locais), RAG, tool calling
 - **Dados:** MySQL, SQLite
-- **Qualidade e infraestrutura:** Git, Docker, GitHub Actions (CI), JUnit 5, Mockito, pytest
+- **Qualidade e infraestrutura:** Git, Docker, GitHub Actions (CI), pytest, JUnit 5, Mockito
 
 ---
 
