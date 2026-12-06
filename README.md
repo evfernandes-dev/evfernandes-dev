@@ -6,6 +6,13 @@ Systems Analysis and Development student (2026–2029). I build LLM applications
 
 At a public pharmacy in Recife, I built a Python tool to plan medication dispensing, which taught me to build software around real operational needs.
 
+## Selected projects
+
+- [hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval) — LLM evaluation on the Tower of Hanoi
+- [estoque-ia](https://github.com/evfernandes-dev/estoque-ia) — local agent with tool calling and RAG
+- [helpdesk-pro](https://github.com/evfernandes-dev/helpdesk-pro) — REST API with Spring Boot
+- [dosecerta](https://github.com/evfernandes-dev/dosecerta) — GLP-1 diary in Next.js
+
 ## Stack
 
 - **AI & LLMs:** Python · Ollama · Groq API · RAG · LLM integrations
