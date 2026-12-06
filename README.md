@@ -1,30 +1,21 @@
-# Emanuel Vitor Fernandes Nascimento
+Emanuel Vitor | Desenvolvedor de Software
 
-Seeking AI Engineer & Back-End Internship | Python · LLMs · RAG · Java · Spring Boot
+Back-end e IA aplicada · Python · Java · Spring Boot · LLMs · RAG Em busca de estágio em desenvolvimento back-end ou engenharia de IA, em Recife ou remoto.
 
-Systems Analysis and Development student (2026–2029). I build LLM applications and REST APIs on solid back-end foundations, and I measure whether they actually work: in my local LLM experiments on 3-disk Tower of Hanoi, a block-based strategy solved 4/5 runs, while baseline and RAG scored 0/5.
+Construo APIs REST e aplicações com LLMs, e testo se elas realmente funcionam. No meu experimento com modelos locais na Torre de Hanói, uma estratégia de decomposição em blocos resolveu 4 de 5 execuções, enquanto o baseline e o RAG pontuaram 0 de 5.
 
-At a public pharmacy in Recife, I built a Python tool to plan medication dispensing, which taught me to build software around real operational needs.
+Em uma farmácia pública no Recife, desenvolvi uma ferramenta em Python para planejar a dispensação de medicamentos. Foi ali que aprendi a fazer software a partir de uma necessidade operacional real.
 
-## Selected projects
+Stack
+Back-end: Java, Spring Boot, Spring Data JPA, FastAPI, REST
+IA e LLMs: Python, Ollama (modelos locais), API Groq, RAG, tool calling
+Dados: MySQL, PostgreSQL, SQLite
+Ferramentas: Git, Docker, JUnit 5, Mockito
 
-- [hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval) — LLM evaluation on the Tower of Hanoi
-- [estoque-ia](https://github.com/evfernandes-dev/estoque-ia) — local agent with tool calling and RAG
-- [helpdesk-pro](https://github.com/evfernandes-dev/helpdesk-pro) — REST API with Spring Boot
-- [dosecerta](https://github.com/evfernandes-dev/dosecerta) — GLP-1 diary in Next.js
+Formação
+Análise e Desenvolvimento de Sistemas, Estácio (2026 a 2029)
 
-## Stack
-
-- **AI & LLMs:** Python · Ollama · Groq API · RAG · LLM integrations
-- **Back-end:** Java · Spring Boot · Spring Data JPA · FastAPI · REST APIs
-- **Data:** MySQL · PostgreSQL · SQLite
-- **Tools:** Git · Docker · n8n · JUnit 5 · Mockito
-
-## Now learning
-AI agents · RAG pipelines · software architecture · automated testing
-
-## Open to
-AI engineering or back-end internships, in Recife or remote.
-Portuguese (native) · English (B1)
-
-📧 emanuelvitorfn7@gmail.com · 📍 Recife, Brazil
+Contato
+E-mail: emanuelvitorfn7@gmail.com
+Recife, Brasil
+Português (nativo) · Inglês (B1)
