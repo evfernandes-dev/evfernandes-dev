@@ -34,7 +34,6 @@ Em uma farmácia pública no Recife, desenvolvi um app desktop em Python para pl
 ## Formação
 
 - Análise e Desenvolvimento de Sistemas, Estácio (2026 a 2029)
-- Cursos de IA: Databricks e IBM
 
 ---
 
