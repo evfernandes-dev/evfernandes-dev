@@ -1,46 +1,26 @@
-# Emanuel Vitor | Desenvolvedor de Software
+# Emanuel Vitor
 
-**Back-end e IA aplicada · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
+I study Systems Analysis and Development at Estácio (2026–2029).
+I'm looking for a back-end or applied AI internship in Recife, Brazil, or remotely.
 
-Em busca de estágio em desenvolvimento back-end ou engenharia de IA, em Recife ou remoto.
+My work as a pharmacy assistant inspired my inventory and dispensing tools.
 
-*Software developer focused on back-end and applied AI, looking for an internship (remote or Recife, Brazil).*
+## Selected projects
 
----
+- [Hanoi Eval](https://github.com/evfernandes-dev/hanoi-eval) compares 11 prompt
+  conditions. Qwen2.5 3B matched 41 of 70 reference moves at best. [Raw data][v9]
+- [Estoque IA](https://github.com/evfernandes-dev/estoque-ia) uses Ollama
+  to query a fictional pharmacy's SQLite inventory from a terminal or desktop app.
+- [Assistente Financeiro](https://github.com/evfernandes-dev/assistente-financeiro)
+  records expenses from Telegram text and voice messages using FastAPI and PostgreSQL.
+- [Help Desk Pro](https://github.com/evfernandes-dev/helpdesk-pro) manages
+  support tickets through a Java REST API with Spring Boot and MySQL.
+- [IDEON](https://github.com/evfernandes-dev/IDEON) was a team project.
+  I built the [Flask MVP][mvp] and tested permissions and scoring.
 
-## Sobre mim
+[Email](mailto:emanuelvitorfn7@gmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/) ·
+[Portfolio](https://evfernandes-dev.vercel.app/?lang=en)
 
-Construo APIs REST e aplicações com LLMs, e meço se elas realmente funcionam.
-
-No hanoi-eval, um teste exploratório com o qwen2.5:3b (via Ollama), o modelo resolveu a Torre de Hanói de 3 discos em 10 de 10 execuções (temperatura 0) quando recebia o estado e os movimentos legais a cada passo. Com RAG sobre um corpus de regras, errou as 30. Cada movimento é validado em código, e o modelo nunca avalia a si mesmo.
-
-No estoque-ia, um agente com tool calling que consulta o estoque de uma farmácia (dados fictícios), medi o LLM sozinho (6 de 12) e com roteamento determinístico (12 de 12) em um conjunto fixo de 12 perguntas, para separar o que vem do modelo do que vem da engenharia.
-
-No back-end com Java, desenvolvi APIs REST com Spring Boot, MySQL, Spring Security, Docker e testes automatizados.
-
-Em uma farmácia pública no Recife, desenvolvi um app desktop em Python para planejar a dispensação de medicamentos. Foi ali que aprendi a fazer software a partir de uma necessidade operacional real.
-
----
-
-## Stack
-
-- **Back-end:** Python, FastAPI, Java, Spring Boot, Spring Data JPA, Spring Security, APIs REST
-- **IA e LLMs:** Ollama (modelos locais), RAG, tool calling
-- **Dados:** MySQL, SQLite
-- **Qualidade e infraestrutura:** Git, Docker, GitHub Actions (CI), pytest, JUnit 5, Mockito
-
----
-
-## Formação
-
-- Análise e Desenvolvimento de Sistemas, Estácio (2026 a 2029)
-
----
-
-## Contato
-
-- **E-mail:** [emanuelvitorfn7@gmail.com](mailto:emanuelvitorfn7@gmail.com)
-- **LinkedIn:** [Emanuel Vitor Fernandes](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/)
-- **Portfólio:** [evfernandes-dev.vercel.app](https://evfernandes-dev.vercel.app/)
-- **Local:** Recife, Brasil
-- **Idiomas:** Português (nativo) · Inglês (B1)
+[v9]: https://github.com/evfernandes-dev/hanoi-eval/blob/main/experimento_v9/resultados.json
+[mvp]: https://github.com/evfernandes-dev/IDEON/commit/f427b69d1c1ef151e5203017b92b8ba7915b274f
