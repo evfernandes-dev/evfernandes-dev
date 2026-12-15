@@ -14,7 +14,7 @@ In hanoi-eval, an exploratory test with qwen2.5:3b (via Ollama), the model solve
 
 In estoque-ia, an agent with tool calling (the model chooses which function to call) that queries a pharmacy's inventory (fictional data), I measured the LLM working alone (6 out of 12) and with deterministic routing (12 out of 12) on a fixed set of 12 questions, to separate what comes from the model from what comes from the engineering.
 
-No back-end com Java, desenvolvi APIs REST com Spring Boot, MySQL, Spring Security, Docker e testes automatizados.
+On the Java backend, I have built REST APIs with Spring Boot, MySQL, Spring Security, Docker, and automated tests.
 
 Em uma farmácia pública no Recife, desenvolvi um app desktop em Python para planejar a dispensação de medicamentos. Foi ali que aprendi a fazer software a partir de uma necessidade operacional real.
 
