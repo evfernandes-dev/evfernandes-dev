@@ -10,9 +10,9 @@ Seeking an internship in back-end development or AI engineering, in Recife or re
 
 I build REST APIs and LLM-powered applications, and I measure whether they actually work.
 
-In hanoi-eval, an exploratory test with qwen2.5:3b (via Ollama), the model solved the 3-disk Tower of Hanoi in 10 out of 10 runs (temperature 0) when it received the current state and the legal moves at each step. With RAG (retrieval-augmented generation) over a corpus of rules, it failed all 30 runs. Every move is validated in code, and the model never evaluates itself.
+In **[hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval)**, an exploratory test with `qwen2.5:3b` (via Ollama), the model solved the 3-disk Tower of Hanoi in 10 out of 10 runs (temperature 0) when it received the current state and the legal moves at each step. With RAG (retrieval-augmented generation) over a corpus of rules, it failed all 30 runs. Every move is validated in code, and the model never evaluates itself.
 
-In estoque-ia, an agent with tool calling (the model chooses which function to call) that queries a pharmacy's inventory (fictional data), I measured the LLM working alone (6 out of 12) and with deterministic routing (12 out of 12) on a fixed set of 12 questions, to separate what comes from the model from what comes from the engineering.
+In **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**, an agent with tool calling (the model chooses which function to call) that queries a pharmacy's inventory (fictional data), I measured the LLM working alone (6 out of 12) and with deterministic routing (12 out of 12) on a fixed set of 12 questions, to separate what comes from the model from what comes from the engineering.
 
 On the Java backend, I have built REST APIs with Spring Boot, MySQL, Spring Security, Docker, and automated tests.
 
