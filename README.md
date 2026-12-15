@@ -29,9 +29,9 @@ At a public pharmacy in Recife, I built a Python desktop app to plan medication 
 
 ---
 
-## Formação
+## Education
 
-- Análise e Desenvolvimento de Sistemas, Estácio (2026 a 2029)
+- Systems Analysis and Development, Estácio (2026 to 2029)
 
 ---
 
