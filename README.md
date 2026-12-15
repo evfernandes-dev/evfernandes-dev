@@ -10,7 +10,7 @@ Seeking an internship in back-end development or AI engineering, in Recife or re
 
 I build REST APIs and LLM-powered applications, and I measure whether they actually work.
 
-No hanoi-eval, um teste exploratório com o qwen2.5:3b (via Ollama), o modelo resolveu a Torre de Hanói de 3 discos em 10 de 10 execuções (temperatura 0) quando recebia o estado e os movimentos legais a cada passo. Com RAG sobre um corpus de regras, errou as 30. Cada movimento é validado em código, e o modelo nunca avalia a si mesmo.
+In hanoi-eval, an exploratory test with qwen2.5:3b (via Ollama), the model solved the 3-disk Tower of Hanoi in 10 out of 10 runs (temperature 0) when it received the current state and the legal moves at each step. With RAG (retrieval-augmented generation) over a corpus of rules, it failed all 30 runs. Every move is validated in code, and the model never evaluates itself.
 
 No estoque-ia, um agente com tool calling que consulta o estoque de uma farmácia (dados fictícios), medi o LLM sozinho (6 de 12) e com roteamento determinístico (12 de 12) em um conjunto fixo de 12 perguntas, para separar o que vem do modelo do que vem da engenharia.
 
