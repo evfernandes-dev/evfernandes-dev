@@ -12,7 +12,7 @@ I build REST APIs and LLM-powered applications, and I measure whether they actua
 
 In hanoi-eval, an exploratory test with qwen2.5:3b (via Ollama), the model solved the 3-disk Tower of Hanoi in 10 out of 10 runs (temperature 0) when it received the current state and the legal moves at each step. With RAG (retrieval-augmented generation) over a corpus of rules, it failed all 30 runs. Every move is validated in code, and the model never evaluates itself.
 
-No estoque-ia, um agente com tool calling que consulta o estoque de uma farmácia (dados fictícios), medi o LLM sozinho (6 de 12) e com roteamento determinístico (12 de 12) em um conjunto fixo de 12 perguntas, para separar o que vem do modelo do que vem da engenharia.
+In estoque-ia, an agent with tool calling (the model chooses which function to call) that queries a pharmacy's inventory (fictional data), I measured the LLM working alone (6 out of 12) and with deterministic routing (12 out of 12) on a fixed set of 12 questions, to separate what comes from the model from what comes from the engineering.
 
 No back-end com Java, desenvolvi APIs REST com Spring Boot, MySQL, Spring Security, Docker e testes automatizados.
 
