@@ -35,7 +35,7 @@ At a public pharmacy in Recife, I built a Python desktop app to plan medication 
 
 ---
 
-## Contato
+## Contact
 
 - **E-mail:** [emanuelvitorfn7@gmail.com](mailto:emanuelvitorfn7@gmail.com)
 - **LinkedIn:** [Emanuel Vitor Fernandes](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/)
