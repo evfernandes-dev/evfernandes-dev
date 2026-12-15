@@ -22,7 +22,7 @@ At a public pharmacy in Recife, I built a Python desktop app to plan medication 
 
 ## Stack
 
-- **Back-end:** Python, FastAPI, Java, Spring Boot, Spring Data JPA, Spring Security, APIs REST
+- **Back-end:** Python, FastAPI, Java, Spring Boot, Spring Data JPA, Spring Security, REST APIs
 - **IA e LLMs:** Ollama (modelos locais), RAG, tool calling
 - **Dados:** MySQL, SQLite
 - **Qualidade e infraestrutura:** Git, Docker, GitHub Actions (CI), pytest, JUnit 5, Mockito
