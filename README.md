@@ -1,6 +1,6 @@
 # Emanuel Vitor | Software Developer
 
-**Back-end e IA aplicada · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
+**Back-end and Applied AI · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
 
 Em busca de estágio em desenvolvimento back-end ou engenharia de IA, em Recife ou remoto.
 
