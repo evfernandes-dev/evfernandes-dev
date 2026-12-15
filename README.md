@@ -2,7 +2,7 @@
 
 **Back-end and Applied AI · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
 
-Seeking an internship in back-end development or AI engineering, in Recife or remote.
+Seeking an internship in back-end development or AI engineering, in Recife or remotely.
 
 ---
 
@@ -14,7 +14,7 @@ In **[hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval)**, an explorato
 
 In **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**, an agent with tool calling (the model chooses which function to call) that queries a pharmacy's inventory (fictional data), I measured the LLM working alone (6 out of 12) and with deterministic routing (12 out of 12) on a fixed set of 12 questions, to separate what comes from the model from what comes from the engineering.
 
-On the Java backend, I have built REST APIs with Spring Boot, MySQL, Spring Security, Docker, and automated tests.
+On the Java back end, I have built REST APIs with Spring Boot, MySQL, Spring Security, Docker, and automated tests.
 
 At a public pharmacy in Recife, I built a Python desktop app to plan medication dispensing ([calculadora-valproato](https://github.com/evfernandes-dev/calculadora-valproato)). That is where I learned to write software for a real operational need.
 
