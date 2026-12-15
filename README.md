@@ -6,7 +6,7 @@ Seeking an internship in back-end development or AI engineering, in Recife or re
 
 ---
 
-## Sobre mim
+## About Me
 
 Construo APIs REST e aplicações com LLMs, e meço se elas realmente funcionam.
 
