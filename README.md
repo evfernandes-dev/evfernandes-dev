@@ -2,9 +2,7 @@
 
 **Back-end and Applied AI · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
 
-Em busca de estágio em desenvolvimento back-end ou engenharia de IA, em Recife ou remoto.
-
-*Software developer focused on back-end and applied AI, looking for an internship (remote or Recife, Brazil).*
+Seeking an internship in back-end development or AI engineering, in Recife or remote.
 
 ---
 
