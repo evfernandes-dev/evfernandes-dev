@@ -16,7 +16,7 @@ In estoque-ia, an agent with tool calling (the model chooses which function to c
 
 On the Java backend, I have built REST APIs with Spring Boot, MySQL, Spring Security, Docker, and automated tests.
 
-Em uma farmácia pública no Recife, desenvolvi um app desktop em Python para planejar a dispensação de medicamentos. Foi ali que aprendi a fazer software a partir de uma necessidade operacional real.
+At a public pharmacy in Recife, I built a Python desktop app to plan medication dispensing ([calculadora-valproato](https://github.com/evfernandes-dev/calculadora-valproato)). That is where I learned to write software for a real operational need.
 
 ---
 
