@@ -8,7 +8,7 @@ Seeking an internship in back-end development or AI engineering, in Recife or re
 
 ## About Me
 
-Construo APIs REST e aplicações com LLMs, e meço se elas realmente funcionam.
+I build REST APIs and LLM-powered applications, and I measure whether they actually work.
 
 No hanoi-eval, um teste exploratório com o qwen2.5:3b (via Ollama), o modelo resolveu a Torre de Hanói de 3 discos em 10 de 10 execuções (temperatura 0) quando recebia o estado e os movimentos legais a cada passo. Com RAG sobre um corpus de regras, errou as 30. Cada movimento é validado em código, e o modelo nunca avalia a si mesmo.
 
