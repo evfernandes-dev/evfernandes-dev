@@ -1,4 +1,4 @@
-# Emanuel Vitor | Desenvolvedor de Software
+# Emanuel Vitor | Software Developer
 
 **Back-end e IA aplicada · Python · FastAPI · Java · Spring Boot · LLMs · RAG**
 
