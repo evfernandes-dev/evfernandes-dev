@@ -41,4 +41,4 @@ At a public pharmacy in Recife, I built a Python desktop app to plan medication 
 - **LinkedIn:** [Emanuel Vitor Fernandes](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/)
 - **Portfolio:** [evfernandes-dev.vercel.app](https://evfernandes-dev.vercel.app/)
 - **Location:** Recife, Brazil
-- **Idiomas:** Português (nativo) · Inglês (B1)
+- **Languages:** Portuguese (native) · English (B1)
