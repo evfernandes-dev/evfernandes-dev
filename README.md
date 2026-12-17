@@ -13,7 +13,7 @@ My rule: **the code owns the truth, the model only proposes.** I work at a publi
 - **[hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval)**: lab testing a small local LLM (Ollama) on the Tower of Hanoi. A procedural prompt solved **9/10** episodes; RAG solved **0/30**, even with correct retrieval. 210 tests, reproducible, negative result documented.
 - **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**: local agent with tool calling over a fictional pharmacy stock. The model never writes SQL. On 12 fixed questions: **6/12** LLM alone, **12/12** with deterministic routing.
 - **[helpdesk-pro](https://github.com/evfernandes-dev/helpdesk-pro)**: help desk REST API with Spring Boot, MySQL, Spring Security and Docker.
-- **[cube-eval](https://github.com/evfernandes-dev/cube-eval)**: RAG ablation, same model and 20 positions, with and without retrieved examples.
+- **[cube-eval](https://github.com/evfernandes-dev/cube-eval)**: RAG lab on a 2×2 cube, same model and 20 positions, with and without retrieved examples.
 
 ## Stack
 
