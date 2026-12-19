@@ -10,9 +10,9 @@ My rule: **the code owns the truth, the model only proposes.**
 
 ## AI projects
 
-- **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**: local agent with tool calling over a pharmacy stock. The model never writes SQL. 6/12 with the LLM alone → **12/12** with deterministic routing.
+- **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**: local agent with tool calling over a pharmacy stock. The model never writes SQL: the code validates every tool call, the database opens read-only, and drug names and dates in the answer are checked against the tool output. 164 tests.
 - **[hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval)**: eval lab for small local LLMs. A procedural prompt solved **9/10**, while RAG solved 0/30 even with correct retrieval, so I dropped RAG for procedural tasks. 210 tests, reproducible.
-- **[cube-eval](https://github.com/evfernandes-dev/cube-eval)**: RAG lab on a 2×2 cube with Qwen2.5 3B. Plain RAG solved 0/60 vs 11/60 without it, so now I'm comparing two hybrid RAG strategies side by side. 218 tests.
+- **[cube-eval](https://github.com/evfernandes-dev/cube-eval)**: RAG lab on a 2×2 cube with Qwen2.5 3B. Plain RAG solved 0/60 vs 11/60 without it, so now I'm comparing two hybrid RAG strategies side by side. 245 tests.
 - **[assistente-financeiro](https://github.com/evfernandes-dev/assistente-financeiro)**: AI Telegram bot that records expenses and income from text or voice and generates monthly reports.
 
 ## Back-end and real use
@@ -22,7 +22,7 @@ My rule: **the code owns the truth, the model only proposes.**
 
 ## Stack
 
-**AI:** Ollama, local LLMs (Qwen), RAG, tool calling, agents, LangGraph, LLM evaluation
+**AI:** Ollama, local LLMs (Qwen), RAG, tool calling, agents, LLM evaluation
 **Back end:** Python, FastAPI, Java, Spring Boot, JPA, Spring Security
 **Data:** MySQL, SQLite
 **Quality:** Git, Docker, GitHub Actions, pytest, JUnit 5, Mockito
