@@ -1,6 +1,5 @@
 # Emanuel Vitor | Software Developer
 
-**Back-end and Applied AI** · Python · FastAPI · Java · Spring Boot · LLMs · RAG
 Seeking an internship in back-end development or AI engineering, in Recife or remotely.
 
 📧 emanuelvitorfn7@gmail.com · [LinkedIn](https://www.linkedin.com/in/emanuel-vitor-fernandes-6a3796421/) · [Portfolio](https://evfernandes-dev.vercel.app/)
