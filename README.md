@@ -10,7 +10,7 @@ My rule: **the code owns the truth, the model only proposes.**
 
 ## AI projects
 
-- **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**: local agent with tool calling over a pharmacy stock. The model never writes SQL: the code validates every tool call, the database opens read-only, and drug names and dates in the answer are checked against the tool output. One without backing gets a warning, the answer is not blocked. 164 tests.
+- **[estoque-ia](https://github.com/evfernandes-dev/estoque-ia)**: local agent with tool calling over a pharmacy stock. The model never writes SQL: the code validates every tool call, the database opens read-only, and drug names and dates in the answer are checked against the tool output. One without backing gets a warning, the answer is not blocked. 166 tests.
 - **[hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval)**: eval lab for small local LLMs. With the same prompt (v7) the model solved 0/30 with RAG and 0/30 without it. A different, procedural prompt (v6, no RAG) solved **9/10** in a 10-game pilot. What changed the result was the prompt, not RAG. 210 tests.
 - **[cube-eval](https://github.com/evfernandes-dev/cube-eval)**: RAG lab on a 2×2 cube with Qwen2.5 3B. It solved 0/60 with examples and 11/60 without, but that gap does not measure RAG: without examples the model almost always repeated `R'`, and at T=0 it tied with a policy that only plays `R'`. The app also compares two hybrid RAG strategies side by side. 245 tests.
 - **[assistente-financeiro](https://github.com/evfernandes-dev/assistente-financeiro)**: AI Telegram bot that records expenses and income from text or voice and generates monthly reports.
