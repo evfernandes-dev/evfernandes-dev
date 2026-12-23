@@ -17,6 +17,7 @@ My rule: **the code owns the truth, the model only proposes.**
 
 ## Back-end and real use
 
+- **[digital-banking-api](https://github.com/evfernandes-dev/digital-banking-api)**: bank account REST API with Java 25, Spring Boot 4 and MySQL. Every balance change goes to an append-only ledger, and transfers lock both accounts in a fixed order so crossed transfers do not deadlock. Tested against a real MySQL with Testcontainers. Study project, no authentication.
 - **[calculadora-valproato](https://github.com/evfernandes-dev/calculadora-valproato)**: desktop app used daily by **4 people** at the public pharmacy where I work in Recife. Cut valproate dispensing planning from **20 to 5 minutes** (CustomTkinter + MySQL).
 - **[helpdesk-pro](https://github.com/evfernandes-dev/helpdesk-pro)**: help desk REST API with Spring Boot, Spring Security, MySQL and Docker.
 
