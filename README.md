@@ -14,6 +14,7 @@ My rule: **the code owns the truth, the model only proposes.**
 - **[hanoi-eval](https://github.com/evfernandes-dev/hanoi-eval)**: eval lab for small local LLMs. A procedural prompt solved **9/10**, while RAG solved 0/30 even with correct retrieval, so I dropped RAG for procedural tasks. 210 tests, reproducible.
 - **[cube-eval](https://github.com/evfernandes-dev/cube-eval)**: RAG lab on a 2×2 cube with Qwen2.5 3B. Plain RAG solved 0/60 vs 11/60 without it, so now I'm comparing two hybrid RAG strategies side by side. 245 tests.
 - **[assistente-financeiro](https://github.com/evfernandes-dev/assistente-financeiro)**: AI Telegram bot that records expenses and income from text or voice and generates monthly reports.
+- **[rastro-zero-ai](https://github.com/evfernandes-dev/rastro-zero-ai)**: arcade pilot trained with the cross-entropy method (policy optimization, not an LLM). On 100 unseen seeds it averaged 130,677 points against 129,868 for a hand-tuned pilot. The 95% interval of that gap includes zero, so I do not claim it is better.
 
 ## Back-end and real use
 
