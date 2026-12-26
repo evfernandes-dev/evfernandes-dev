@@ -22,7 +22,7 @@ My rule: **the code owns the truth, the model only proposes.**
 - **[calculadora-valproato](https://github.com/evfernandes-dev/calculadora-valproato)**: desktop app used daily by **4 people** at the public pharmacy where I work in Recife. Cut valproate dispensing planning from **20 to 5 minutes** (CustomTkinter + MySQL).
 - **[helpdesk-pro](https://github.com/evfernandes-dev/helpdesk-pro)**: help desk REST API with Spring Boot, Spring Security, MySQL and Docker.
 
-## Stack
+## 
 
 **AI:** Ollama, local LLMs (Qwen), RAG, tool calling, agents, LLM evaluation
 **Back end:** Python, FastAPI, Java, Spring Boot, JPA, Spring Security
